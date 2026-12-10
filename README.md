@@ -57,7 +57,7 @@ pip install requests pyserial esptool termcolor
 ### Windows Console Example
 
 ```text
-(flasher) C:\ALL.PYTHON.PROJECTS\Meshtastic\flasher>py meshtastic_flasher_v0.1.0.py
+(flasher) C:\ALL.PYTHON.PROJECTS\Meshtastic\flasher>py meshtastic_flasher_v1.0.0.py
   [1] COM6 — USB Serial Device (COM6)
 
 Select serial port (1-2): 1
